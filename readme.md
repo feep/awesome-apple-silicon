@@ -19,7 +19,7 @@ Contribution guidelines forthcoming. If you have something to add before then, y
 - [Is Apple silicon ready?](https://isapplesiliconready.com/)
 
 ### Native apps
-- [oats](https://github.com/ariso-ai/oats) - Open-source macOS 14+ Apple Silicon meeting-notes menu bar app with live transcription, speaker labels, summaries, and offline on-device mode.
+- [oats](https://github.com/ariso-ai/oats) - Open-source local-first macOS 14+ Apple Silicon meeting-notes app with live transcription, speaker labels, summaries, and offline on-device mode.
 
 ### Package managers
 - `brew` News: Homebrew/brew/#7857
