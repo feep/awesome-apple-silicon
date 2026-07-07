@@ -18,6 +18,9 @@ Contribution guidelines forthcoming. If you have something to add before then, y
 - [Does it ARM?](https://doesitarm.com/) [[github](https://github.com/ThatGuySam/doesitarm#readme)]
 - [Is Apple silicon ready?](https://isapplesiliconready.com/)
 
+### Native apps
+- [oats](https://github.com/ariso-ai/oats) - Open-source macOS 14+ Apple Silicon meeting-notes menu bar app with live transcription, speaker labels, summaries, and offline on-device mode.
+
 ### Package managers
 - `brew` News: Homebrew/brew/#7857
 - `pkgsrc` Binary packages: joyent/pkgsrc/#287
