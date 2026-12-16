@@ -32,6 +32,7 @@ Contribution guidelines forthcoming. If you have something to add before then, y
 
 ### Virtualized
 - [How to run ... Ubuntu for ARM64 in QEMU on Apple Silicon](https://gist.github.com/niw/e4313b9c14e968764a52375da41b4278#file-readme-md) 
+- [Gold VM Manager](https://goldvmmanager.com) - Free, open-source macOS GUI for managing Tart VMs on Apple Silicon: isolated Linux desktops where AI coding agents (Claude Code, Codex, Cursor) can run, break, and rebuild sandboxes in seconds, with one-click templates and drag-and-drop file transfer.
 
 ### Docker
 - A [Tech Preview](https://www.docker.com/blog/download-and-try-the-tech-preview-of-docker-desktop-for-m1/) is available. 2020-12-16
