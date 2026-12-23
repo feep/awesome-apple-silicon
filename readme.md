@@ -24,6 +24,7 @@ Contribution guidelines forthcoming. If you have something to add before then, y
 
 ### Native libraries and projects
 - Apple-Silicon-optimized TensorFlow and TensorFlow Addons. [[github](https://github.com/apple/tensorflow_macos)]
+- [TriCore GCC for macOS](https://github.com/winterlzd/tricore-gcc-macos-arm64) - Native ARM64 cross-compilation toolchain and TricoreKit development app for Infineon AURIX.
 
 ## Linux
 
